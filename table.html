@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+td, th {
+    border: 1px solid green;
+    padding: 10px;
+}
+
+th {
+    background-color: rgb(164, 237, 99);
+    color: white;
+    border: 1px solid rgb(117, 196, 233);
+}
+
+table {
+    border-bottom: collapse;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+tbody>tr {
+    cursor: pointer;
+}
+
+tbody>tr:hover {
+    background-color: #dae8b8;
+    color: rgb(78, 119, 184);
+}
+
+tr:nth-child(odd) {
+    background-color: #e7e7e7;
+    color:#fff;
+    text-shadow: 2px 2px 3px blue, 2px 2px 5px rgb(255, 0, 0);
+}
+</style>
+</head>
+<body>
+    <table border="1">
+        <caption>daftar mahasiswa</caption>
+        <thead>
+            <tr>
+<th rowspan="2">NO</th>
+<th rowspan="2">NIM</th>
+<th colspan="2">MAHASISWA</th>
+
+            </tr>
+            <tr>
+<th>NAMA</th>
+<th>PRODI</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>2402011025</td>
+                <td>panji masamudro</td>
+                <td>presiden</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>2402011014</td>
+                <td>reno undhari</td>
+                <td>mentri</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>2402011014</td>
+                <td>amril nur hidayat</td>
+                <td>bupati</td>
+            <tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="4">jumlah</td>
+                <td></td>
+            </tr>
+        </tfoot>
+        <button>submit</button>
+    </table>
+</body>
+</html>
